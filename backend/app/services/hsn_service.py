@@ -1,6 +1,6 @@
 import spacy
 import re
-from backend.app.data.hsn_data import HSN_DATABASE, SAC_DATABASE
+from app.data.hsn_data import HSN_DATABASE, SAC_DATABASE
 
 nlp = spacy.load("en_core_web_sm")
 
