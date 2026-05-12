@@ -6,8 +6,6 @@ from email.mime.multipart import MIMEMultipart
 
 SMTP_HOST     = "smtp.gmail.com"
 SMTP_PORT     = 587
-SMTP_USER     = "dhaksana8272@gmail.com"
-SMTP_PASSWORD = "ouihftsopoznbbku"
 
 
 def send_verification_email(
